@@ -28,7 +28,9 @@ Herramienta de comunicación y colaboración de Microsoft 365: chat, reuniones, 
 Ordenadas por impacto × incertidumbre — la primera es la próxima a atacar.
 
 1. [product] [viability] IT elige el plan por costo y cobertura de licencias, sin consultar a los Team Leads: mejorar las funciones de reunión no se convierte en upgrades a Max porque quien las valora no es quien compra.
-2. [product] [viability] Las cuentas que bajan de plan citan "funciones que no usamos" refiriéndose sobre todo a las capacidades avanzadas de reunión de Max.
-3. [product] [value] Los Team Leads colaboran en herramientas externas durante la reunión porque el trabajo ya vive ahí antes y después, no porque Whiteboard o las notas nativas sean peores: mejorar las funciones nativas no movería ese 29%.
-4. [product] [value] Los Team Leads conducen sus reuniones en Teams porque viene instalado, no porque lo prefieran: si pudieran, elegirían otra herramienta.
-5. [product] [value] La queja de "demasiadas reuniones" viene de los participantes; los Team Leads que convocan no la sienten como un problema propio.
+2. [opportunity: colaboracion-en-vivo-fuera-de-teams] [viability] En el segmento Business Premium tecnología, el comprador de IT sube de Premium a Max si eso le permite dar de baja o contener Miro, Mural o FigJam: reducir el gasto y el riesgo de las herramientas externas pesa en su decisión de upgrade, aunque los Team Leads no participen de ella.
+3. [product] [viability] Las cuentas que bajan de plan citan "funciones que no usamos" refiriéndose sobre todo a las capacidades avanzadas de reunión de Max.
+4. [product] [value] Los Team Leads colaboran en herramientas externas durante la reunión porque el trabajo ya vive ahí antes y después, no porque Whiteboard o las notas nativas sean peores: mejorar las funciones nativas no movería ese 29%.
+5. [opportunity: colaboracion-en-vivo-fuera-de-teams] [value] En el segmento Business Premium tecnología, las sesiones de más de 5 personas que se mudan a Miro, Mural o FigJam rinden peor que las que no: más comentarios negativos sobre colaboración y una parte de los participantes que no sigue el enlace o no puede editar.
+6. [product] [value] Los Team Leads conducen sus reuniones en Teams porque viene instalado, no porque lo prefieran: si pudieran, elegirían otra herramienta.
+7. [product] [value] La queja de "demasiadas reuniones" viene de los participantes; los Team Leads que convocan no la sienten como un problema propio.
